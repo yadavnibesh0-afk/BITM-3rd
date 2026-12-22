@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Online Course Enrollment Form</title>
+</head>
+
+<body>
+    <h2 align="center">Online Course Enrollment Form</h2>
+    <form>
+        <legend><b>Personal Information</b></legend>
+        <label for="Full name">Full Name:</label><br>
+        <input type="text" id="Full name" name="Full name"><br><br>
+        <label for="Gender">Gender:</label><br>
+        <input type="radio" id="male" name="Gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="Gender" value="female">
+        <label for="female">Female</label><br><br>
+        <label for="Date Of Birth">Date of Birth:</label><br>
+        <input type="date" id="Date Of Birth" name="Date Of Birth"><br><br>
+        <label for="Address">Address:</label><br>
+        <textarea id="Address" name="Address" rows="4" cols="10" required></textarea><br><br>
+        <label for="Phone Number">Phone Number:</label><br>
+        <input type="tel" id="Phone Number" name="Phone Number"><br><br>
+        <label for="Email">Email:</label><br>
+        <input type="email" id="Email" name="Email"><br><br>
+        <form>
+            <label for="Course Selection">Course Selection:</label><br>
+            <select id="Course Selection" name="Course Selection">
+                <option value="">Select a course</option>
+                <option value="web_development">Web Development</option>
+                <option value="data_science">Data Science</option>
+                <option value="digital_marketing">Digital Marketing</option>
+            </select><br><br>
+        </form>
+        <br>
+        <form>
+            <label for="Preferred Schedule">Preferred Schedule:</label><br>
+            <input type="radio" id="morning" name="Preferred Schedule" value="morning">
+            <label for="morning">Morning</label><br>
+            <input type="radio" id="afternoon" name="Preferred Schedule" value="afternoon">
+            <label for="afternoon">Afternoon</label><br>
+            <input type="radio" id="evening" name="Preferred Schedule" value="evening">
+            <label for="evening">Evening</label><br><br>
+        </form>
+        <br>
+        <form>
+            <label for="Payment Method">Payment Method:</label><br>
+            <input type="checkbox" name="Payment Method[]" value="credit_card">Credit card<br>
+
+            <input type="checkbox" name="Payment Method[]" value="debit_card">Debit Card<br>
+
+            <input type="checkbox" name="Payment Method[]" value="Digital Wallet">Digital Wallet<br>
+
+            <input type="checkbox" name="Payment Method[]" value="bank_transfer">Bank Transfer<br>
+        </form>
+        <br>
+        <form>
+            <label for="Additional Notes">Additional Notes:</label><br>
+            <textarea id="Additional Notes" name="Additional Notes" rows="4" cols="20"></textarea><br><br>
+        </form>
+        <br>
+        <form>
+            <label>Course Duration:</label><br>
+            <input type="date" name="start_date" min="2027-01-01" required> Start Date<br><br>
+            <input type="date" name="end_date" max="2030-12-31" required> End Date<br><br>
+
+        </form>
+
+    </form>
+</body>
+
+</html>
