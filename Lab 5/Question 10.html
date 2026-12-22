@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Online Hotel Room Booking Form</title>
+</head>
+
+<body>
+    <h2 align="center">Online Hotel Room Booking Form</h2>
+    <form>
+        <label for="Full name">Full Name:</label><br>
+        <input type="text" id="Full name" name="Full name"><br><br>
+
+        <label for="Email">Email:</label><br>
+        <input type="email" id="Email" name="Email"><br><br>
+
+        <label for="Phone">Phone Number:</label><br>
+        <input type="tel" id="Phone" name="Phone"><br><br>
+
+        <label for="Check-in">Check-in Date:</label><br>
+        <input type="date" id="Check-in" name="Check-in"><br><br>
+
+        <label for="Check-out">Check-out Date:</label><br>
+        <input type="date" id="Check-out" name="Check-out"><br><br>
+
+        <label for="Room Type">Room Type:</label><br>
+        <select id="Room Type" name="Room Type">
+            <option value="">Select a room type</option>
+            <option value="single">Single Room</option>
+            <option value="double">Double Room</option>
+            <option value="suite">Suite</option>
+        </select><br><br>
+
+        <label for="Number of Guests">Number of Guests:</label><br>
+        <input type="number" id="Number of Guests" name="Number of Guests" min="1"><br><br>
+
+        <label for="Special Requests">Special Requests:</label><br>
+        <textarea id="Special Requests" name="Special Requests" rows="4" cols="50"></textarea><br><br>
+
+        <label for="Payment Method">Payment Method:</label><br>
+        <input type="radio" id="credit_card" name="Payment Method" value="credit_card">
+        <label for="credit_card">Credit Card</label><br>
+        <input type="radio" id="debit_card" name="Payment Method" value="debit_card">
+        <label for="debit_card">Debit Card</label><br>
+        <input type="radio" id="Digital Wallet" name="Payment Method" value="Digital Wallet">
+        <label for="Digital Wallet">Digital Wallet</label><br>
+        <br>
+        <center>
+            <input type="submit" value="Book Now">
+        </center>
+    </form>
+</body>
+
+</html>
