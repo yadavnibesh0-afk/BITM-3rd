@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Webpage</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .media {
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+        }
+
+        audio {
+            width: 100%;
+        }
+
+        video {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Multimedia Webpage</h1>
+
+        <!-- Audio Section -->
+        <h2>Audio Gallery</h2>
+
+        <div class="media">
+            <h3>Audio 1 - Relaxing Music</h3>
+            <audio controls autoplay loop muted>
+                <source src="audio1.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </div>
+
+        <div class="media">
+            <h3>Audio 2 - Nature Sounds</h3>
+            <audio controls>
+                <source src="audio2.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </div>
+
+        <!-- Video Section -->
+        <h2>Video Gallery</h2>
+
+        <div class="media">
+            <h3>Video 1 - Nature Video</h3>
+            <video controls autoplay muted loop>
+                <source src="video1.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </div>
+
+        <div class="media">
+            <h3>Video 2 - Travel Video</h3>
+            <video controls>
+                <source src="video2.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
